@@ -122,5 +122,5 @@ Config files in `config/` directory are embedded into the binary at compile time
 - `tokio` + `reqwest` - async HTTP client
 - `serde` + `serde_json` - JSON serialization
 - `clap` - CLI parsing with subcommands
-- `colored` + `comfy-table` - terminal output formatting
+- `colored` - terminal output formatting
 - `ipnet` - IP network/CIDR parsing and matching
