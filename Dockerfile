@@ -10,7 +10,7 @@
 # shell, no package manager. Builder and runtime are both Debian 13 (trixie),
 # so the binary runs against the glibc it was built with.
 
-ARG RUST_VERSION=1.99
+ARG RUST_VERSION=1.100
 
 FROM rust:${RUST_VERSION}-slim-trixie AS build
 ARG TARGETARCH
